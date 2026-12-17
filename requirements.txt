@@ -1,0 +1,3 @@
+pygame>=2.5
+tinytag>=2.0
+pillow>=10
